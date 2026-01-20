@@ -1,0 +1,7 @@
+{
+  "name": "Alphonso Refrigeration Portal",
+  "description": "A high-end professional web presence for Alphonso Refrigeration Enterprises, featuring service booking, business information, and an AI-powered cooling consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
